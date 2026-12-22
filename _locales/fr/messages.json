@@ -1,0 +1,77 @@
+{
+  "extensionName": {
+    "message": "Suspension d'Onglets"
+  },
+  "extensionDescription": {
+    "message": "Suspend automatiquement les onglets inactifs pour économiser la mémoire et le CPU."
+  },
+  "optionsTitle": {
+    "message": "Paramètres — Suspension d'Onglets"
+  },
+  "optionsHeading": {
+    "message": "Paramètres de la Suspension d'Onglets"
+  },
+  "generalLegend": {
+    "message": "Général"
+  },
+  "enableAuto": {
+    "message": "Activer la suspension automatique"
+  },
+  "minutesInactive": {
+    "message": "Suspendre après (minutes)"
+  },
+  "exceptionsLegend": {
+    "message": "Exceptions"
+  },
+  "ignorePinned": {
+    "message": "Ignorer les onglets épinglés"
+  },
+  "ignoreAudio": {
+    "message": "Ignorer les onglets avec audio/vidéo"
+  },
+  "ignoreActive": {
+    "message": "Ne jamais suspendre l'onglet visible/actif"
+  },
+  "excludedDomainsLabel": {
+    "message": "Domaines toujours ignorés (un par ligne) :"
+  },
+  "excludedDomainsHint": {
+    "message": "ex : mail.google.com"
+  },
+  "saveButton": {
+    "message": "Enregistrer"
+  },
+  "savedStatus": {
+    "message": "Enregistré ✓"
+  },
+  "popupTitle": {
+    "message": "Suspension d'Onglets"
+  },
+  "autoSuspendLabel": {
+    "message": "Suspension automatique"
+  },
+  "suspendCurrent": {
+    "message": "Suspendre cet onglet maintenant"
+  },
+  "suspendAll": {
+    "message": "Suspendre tous les onglets"
+  },
+  "openOptions": {
+    "message": "Paramètres avancés"
+  },
+  "suspendedTitle": {
+    "message": "Onglet suspendu"
+  },
+  "restoreButton": {
+    "message": "Restaurer l'onglet"
+  },
+  "developerLink": {
+    "message": "Développeur : niltoncunha.com.br"
+  },
+  "donateLink": {
+    "message": "Soutenir le développement ☕"
+  },
+  "aboutLegend": {
+    "message": "À propos"
+  }
+}

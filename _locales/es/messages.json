@@ -1,0 +1,77 @@
+{
+  "extensionName": {
+    "message": "Suspensor de Pestañas"
+  },
+  "extensionDescription": {
+    "message": "Suspende automáticamente pestañas inactivas para ahorrar memoria y CPU."
+  },
+  "optionsTitle": {
+    "message": "Configuración — Suspensor de Pestañas"
+  },
+  "optionsHeading": {
+    "message": "Configuración del Suspensor de Pestañas"
+  },
+  "generalLegend": {
+    "message": "General"
+  },
+  "enableAuto": {
+    "message": "Activar suspensión automática"
+  },
+  "minutesInactive": {
+    "message": "Suspender después de (minutos)"
+  },
+  "exceptionsLegend": {
+    "message": "Excepciones"
+  },
+  "ignorePinned": {
+    "message": "Ignorar pestañas fijadas"
+  },
+  "ignoreAudio": {
+    "message": "Ignorar pestañas con audio/vídeo"
+  },
+  "ignoreActive": {
+    "message": "Nunca suspender la pestaña visible/activa"
+  },
+  "excludedDomainsLabel": {
+    "message": "Dominios siempre ignorados (uno por línea):"
+  },
+  "excludedDomainsHint": {
+    "message": "ej: mail.google.com"
+  },
+  "saveButton": {
+    "message": "Guardar"
+  },
+  "savedStatus": {
+    "message": "Guardado ✓"
+  },
+  "popupTitle": {
+    "message": "Suspensor de Pestañas"
+  },
+  "autoSuspendLabel": {
+    "message": "Suspensión automática"
+  },
+  "suspendCurrent": {
+    "message": "Suspender esta pestaña ahora"
+  },
+  "suspendAll": {
+    "message": "Suspender todas las pestañas"
+  },
+  "openOptions": {
+    "message": "Configuración avanzada"
+  },
+  "suspendedTitle": {
+    "message": "Pestaña suspendida"
+  },
+  "restoreButton": {
+    "message": "Restaurar pestaña"
+  },
+  "developerLink": {
+    "message": "Desarrollador: niltoncunha.com.br"
+  },
+  "donateLink": {
+    "message": "Apoya el desarrollo ☕"
+  },
+  "aboutLegend": {
+    "message": "Acerca de"
+  }
+}

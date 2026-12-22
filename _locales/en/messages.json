@@ -1,0 +1,77 @@
+{
+  "extensionName": {
+    "message": "Tab Suspender"
+  },
+  "extensionDescription": {
+    "message": "Automatically suspends inactive tabs to save memory and CPU."
+  },
+  "optionsTitle": {
+    "message": "Settings — Tab Suspender"
+  },
+  "optionsHeading": {
+    "message": "Tab Suspender Settings"
+  },
+  "generalLegend": {
+    "message": "General"
+  },
+  "enableAuto": {
+    "message": "Enable automatic suspension"
+  },
+  "minutesInactive": {
+    "message": "Suspend after (minutes)"
+  },
+  "exceptionsLegend": {
+    "message": "Exceptions"
+  },
+  "ignorePinned": {
+    "message": "Ignore pinned tabs"
+  },
+  "ignoreAudio": {
+    "message": "Ignore tabs with audio/video"
+  },
+  "ignoreActive": {
+    "message": "Never suspend the visible/active tab"
+  },
+  "excludedDomainsLabel": {
+    "message": "Always ignore domains (one per line):"
+  },
+  "excludedDomainsHint": {
+    "message": "e.g. mail.google.com"
+  },
+  "saveButton": {
+    "message": "Save"
+  },
+  "savedStatus": {
+    "message": "Saved ✓"
+  },
+  "popupTitle": {
+    "message": "Tab Suspender"
+  },
+  "autoSuspendLabel": {
+    "message": "Automatic suspension"
+  },
+  "suspendCurrent": {
+    "message": "Suspend this tab now"
+  },
+  "suspendAll": {
+    "message": "Suspend all tabs"
+  },
+  "openOptions": {
+    "message": "Advanced settings"
+  },
+  "suspendedTitle": {
+    "message": "Tab suspended"
+  },
+  "restoreButton": {
+    "message": "Restore tab"
+  },
+  "developerLink": {
+    "message": "Developer: niltoncunha.com.br"
+  },
+  "donateLink": {
+    "message": "Support development ☕"
+  },
+  "aboutLegend": {
+    "message": "About"
+  }
+}

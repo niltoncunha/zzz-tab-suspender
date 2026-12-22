@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title data-i18n="suspendedTitle">Aba suspensa</title>
+<style>
+  :root {
+    color-scheme: light dark;
+  }
+  body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: #1e1e1e;
+    color: #ccc;
+    text-align: center;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+  .icon {
+    width: 64px;
+    height: 64px;
+    opacity: 0.6;
+    margin-bottom: 16px;
+  }
+  h1 {
+    font-size: 18px;
+    font-weight: 500;
+    margin: 0 0 6px 0;
+    max-width: 600px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  p {
+    font-size: 13px;
+    color: #888;
+    margin: 0 0 20px 0;
+  }
+  button {
+    background: #3a3a3a;
+    color: #eee;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+  }
+  button:hover {
+    background: #4a4a4a;
+  }
+  .favicon {
+    width: 32px;
+    height: 32px;
+    margin-bottom: 14px;
+  }
+</style>
+</head>
+<body>
+  <img class="favicon" id="favicon" alt="">
+  <h1 id="title" data-i18n="suspendedTitle">Aba suspensa</h1>
+  <p id="url"></p>
+  <button id="restore" data-i18n="restoreButton">Restaurar aba</button>
+
+  <script src="suspended.js"></script>
+</body>
+</html>

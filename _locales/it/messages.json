@@ -1,0 +1,77 @@
+{
+  "extensionName": {
+    "message": "Sospensore di Schede"
+  },
+  "extensionDescription": {
+    "message": "Sospende automaticamente le schede inattive per risparmiare memoria e CPU."
+  },
+  "optionsTitle": {
+    "message": "Impostazioni — Sospensore di Schede"
+  },
+  "optionsHeading": {
+    "message": "Impostazioni del Sospensore di Schede"
+  },
+  "generalLegend": {
+    "message": "Generale"
+  },
+  "enableAuto": {
+    "message": "Attiva sospensione automatica"
+  },
+  "minutesInactive": {
+    "message": "Sospendi dopo (minuti)"
+  },
+  "exceptionsLegend": {
+    "message": "Eccezioni"
+  },
+  "ignorePinned": {
+    "message": "Ignora schede bloccate"
+  },
+  "ignoreAudio": {
+    "message": "Ignora schede con audio/video"
+  },
+  "ignoreActive": {
+    "message": "Non sospendere mai la scheda visibile/attiva"
+  },
+  "excludedDomainsLabel": {
+    "message": "Domini sempre ignorati (uno per riga):"
+  },
+  "excludedDomainsHint": {
+    "message": "es: mail.google.com"
+  },
+  "saveButton": {
+    "message": "Salva"
+  },
+  "savedStatus": {
+    "message": "Salvato ✓"
+  },
+  "popupTitle": {
+    "message": "Sospensore di Schede"
+  },
+  "autoSuspendLabel": {
+    "message": "Sospensione automatica"
+  },
+  "suspendCurrent": {
+    "message": "Sospendi questa scheda ora"
+  },
+  "suspendAll": {
+    "message": "Sospendi tutte le schede"
+  },
+  "openOptions": {
+    "message": "Impostazioni avanzate"
+  },
+  "suspendedTitle": {
+    "message": "Scheda sospesa"
+  },
+  "restoreButton": {
+    "message": "Ripristina scheda"
+  },
+  "developerLink": {
+    "message": "Sviluppatore: niltoncunha.com.br"
+  },
+  "donateLink": {
+    "message": "Sostieni lo sviluppo ☕"
+  },
+  "aboutLegend": {
+    "message": "Informazioni"
+  }
+}

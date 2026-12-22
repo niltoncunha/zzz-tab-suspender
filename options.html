@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title data-i18n="optionsTitle">Configurações — Suspensor de Abas</title>
+<style>
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    max-width: 480px;
+    margin: 40px auto;
+    color: #222;
+    padding: 0 16px;
+  }
+  h1 { font-size: 20px; }
+  fieldset {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 16px;
+  }
+  legend { font-weight: 600; padding: 0 6px; }
+  .field {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+  }
+  label { font-size: 14px; }
+  input[type="number"] {
+    width: 70px;
+    padding: 4px 6px;
+  }
+  textarea {
+    width: 100%;
+    min-height: 70px;
+    box-sizing: border-box;
+    font-family: monospace;
+    font-size: 13px;
+  }
+  button {
+    padding: 10px 18px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  #status {
+    font-size: 13px;
+    color: #16a34a;
+    margin-left: 10px;
+  }
+  small { color: #666; }
+  .links {
+    margin-top: 24px;
+    font-size: 13px;
+    text-align: center;
+  }
+  .links a {
+    color: #2563eb;
+    text-decoration: none;
+    margin: 0 8px;
+  }
+  .links a:hover {
+    text-decoration: underline;
+  }
+</style>
+</head>
+<body>
+  <h1 data-i18n="optionsHeading">Configurações do Suspensor de Abas</h1>
+
+  <fieldset>
+    <legend data-i18n="generalLegend">Geral</legend>
+    <div class="field">
+      <label for="enabled" data-i18n="enableAuto">Ativar suspensão automática</label>
+      <input type="checkbox" id="enabled">
+    </div>
+    <div class="field">
+      <label for="minutesInactive" data-i18n="minutesInactive">Suspender após (minutos)</label>
+      <input type="number" id="minutesInactive" min="1" max="1440">
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend data-i18n="exceptionsLegend">Exceções</legend>
+    <div class="field">
+      <label for="ignorePinned" data-i18n="ignorePinned">Ignorar abas fixadas</label>
+      <input type="checkbox" id="ignorePinned">
+    </div>
+    <div class="field">
+      <label for="ignoreAudio" data-i18n="ignoreAudio">Ignorar abas com áudio/vídeo</label>
+      <input type="checkbox" id="ignoreAudio">
+    </div>
+    <div class="field">
+      <label for="ignoreActiveWindow" data-i18n="ignoreActive">Nunca suspender a aba visível/ativa</label>
+      <input type="checkbox" id="ignoreActiveWindow">
+    </div>
+    <label data-i18n="excludedDomainsLabel">Domínios sempre ignorados (um por linha):</label><br>
+    <small data-i18n="excludedDomainsHint">ex: mail.google.com</small>
+    <textarea id="excludedDomains" placeholder="mail.google.com&#10;docs.google.com"></textarea>
+  </fieldset>
+
+  <button id="save" data-i18n="saveButton">Salvar</button>
+  <span id="status"></span>
+
+  <fieldset>
+    <legend data-i18n="aboutLegend">Sobre</legend>
+    <div class="links">
+      <a href="https://niltoncunha.com.br" target="_blank" data-i18n="developerLink">Desenvolvedor: niltoncunha.com.br</a>
+      <br><br>
+      <a href="https://ko-fi.com/niltoncunha" target="_blank" data-i18n="donateLink">Apoie o desenvolvimento ☕</a>
+    </div>
+  </fieldset>
+
+  <script src="options.js"></script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+{
+  "extensionName": {
+    "message": "Suspensor de Abas"
+  },
+  "extensionDescription": {
+    "message": "Suspende automaticamente abas inativas para economizar memória e CPU."
+  },
+  "optionsTitle": {
+    "message": "Configurações — Suspensor de Abas"
+  },
+  "optionsHeading": {
+    "message": "Configurações do Suspensor de Abas"
+  },
+  "generalLegend": {
+    "message": "Geral"
+  },
+  "enableAuto": {
+    "message": "Ativar suspensão automática"
+  },
+  "minutesInactive": {
+    "message": "Suspender após (minutos)"
+  },
+  "exceptionsLegend": {
+    "message": "Exceções"
+  },
+  "ignorePinned": {
+    "message": "Ignorar abas fixadas"
+  },
+  "ignoreAudio": {
+    "message": "Ignorar abas com áudio/vídeo"
+  },
+  "ignoreActive": {
+    "message": "Nunca suspender a aba visível/ativa"
+  },
+  "excludedDomainsLabel": {
+    "message": "Domínios sempre ignorados (um por linha):"
+  },
+  "excludedDomainsHint": {
+    "message": "ex: mail.google.com"
+  },
+  "saveButton": {
+    "message": "Salvar"
+  },
+  "savedStatus": {
+    "message": "Salvo ✓"
+  },
+  "popupTitle": {
+    "message": "Suspensor de Abas"
+  },
+  "autoSuspendLabel": {
+    "message": "Suspensão automática"
+  },
+  "suspendCurrent": {
+    "message": "Suspender esta aba agora"
+  },
+  "suspendAll": {
+    "message": "Suspender todas as abas"
+  },
+  "openOptions": {
+    "message": "Configurações avançadas"
+  },
+  "suspendedTitle": {
+    "message": "Aba suspensa"
+  },
+  "restoreButton": {
+    "message": "Restaurar aba"
+  },
+  "developerLink": {
+    "message": "Desenvolvedor: niltoncunha.com.br"
+  },
+  "donateLink": {
+    "message": "Apoie o desenvolvimento ☕"
+  },
+  "aboutLegend": {
+    "message": "Sobre"
+  }
+}

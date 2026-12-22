@@ -1,0 +1,77 @@
+{
+  "extensionName": {
+    "message": "Tab-Suspendierer"
+  },
+  "extensionDescription": {
+    "message": "Setzt inaktive Tabs automatisch aus, um Speicher und CPU zu sparen."
+  },
+  "optionsTitle": {
+    "message": "Einstellungen — Tab-Suspendierer"
+  },
+  "optionsHeading": {
+    "message": "Einstellungen für Tab-Suspendierer"
+  },
+  "generalLegend": {
+    "message": "Allgemein"
+  },
+  "enableAuto": {
+    "message": "Automatische Suspendierung aktivieren"
+  },
+  "minutesInactive": {
+    "message": "Suspendieren nach (Minuten)"
+  },
+  "exceptionsLegend": {
+    "message": "Ausnahmen"
+  },
+  "ignorePinned": {
+    "message": "Angeheftete Tabs ignorieren"
+  },
+  "ignoreAudio": {
+    "message": "Tabs mit Audio/Video ignorieren"
+  },
+  "ignoreActive": {
+    "message": "Sichtbaren/aktiven Tab niemals suspendieren"
+  },
+  "excludedDomainsLabel": {
+    "message": "Immer ignorierte Domains (eine pro Zeile):"
+  },
+  "excludedDomainsHint": {
+    "message": "z. B. mail.google.com"
+  },
+  "saveButton": {
+    "message": "Speichern"
+  },
+  "savedStatus": {
+    "message": "Gespeichert ✓"
+  },
+  "popupTitle": {
+    "message": "Tab-Suspendierer"
+  },
+  "autoSuspendLabel": {
+    "message": "Automatische Suspendierung"
+  },
+  "suspendCurrent": {
+    "message": "Diesen Tab jetzt suspendieren"
+  },
+  "suspendAll": {
+    "message": "Alle Tabs suspendieren"
+  },
+  "openOptions": {
+    "message": "Erweiterte Einstellungen"
+  },
+  "suspendedTitle": {
+    "message": "Tab suspendiert"
+  },
+  "restoreButton": {
+    "message": "Tab wiederherstellen"
+  },
+  "developerLink": {
+    "message": "Entwickler: niltoncunha.com.br"
+  },
+  "donateLink": {
+    "message": "Entwicklung unterstützen ☕"
+  },
+  "aboutLegend": {
+    "message": "Über"
+  }
+}
